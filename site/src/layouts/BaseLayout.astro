@@ -6,9 +6,12 @@ import Footer from '../components/Footer.astro';
 interface Props {
   title: string;
   description: string;
+  ogImage?: string;
+  noindex?: boolean;
 }
 
-const { title, description } = Astro.props;
+const { title, description, ogImage = '/logo.png', noindex = false } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, 'https://ddlandworksllc.com').toString();
 ---
 
 <!doctype html>
@@ -19,7 +22,21 @@ const { title, description } = Astro.props;
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="description" content={description} />
+		{noindex && <meta name="robots" content="noindex, nofollow" />}
 		<title>{title}</title>
+		<link rel="canonical" href={canonicalURL} />
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={canonicalURL} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={`https://ddlandworksllc.com${ogImage}`} />
+		<meta property="og:site_name" content="D&D Land Works" />
+		<!-- Twitter Card -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={`https://ddlandworksllc.com${ogImage}`} />
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">

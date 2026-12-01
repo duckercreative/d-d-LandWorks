@@ -1,10 +1,18 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
+import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://ddlandworks.com',
+  site: 'https://ddlandworksllc.com',
+  integrations: [
+    sitemap({
+      filter: (page) =>
+        !page.includes('/land-clearing-services-eugene-oregon-v2') &&
+        !page.includes('/services/'),
+    }),
+  ],
   redirects: {
     '/services/utility-excavation': '/utility-trenching-eugene-oregon',
     '/services/brush-clearing': '/brush-clearing-eugene-oregon',

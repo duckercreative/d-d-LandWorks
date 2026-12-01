@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /land-clearing-services-eugene-oregon-v2
+
+Sitemap: https://ddlandworksllc.com/sitemap-index.xml

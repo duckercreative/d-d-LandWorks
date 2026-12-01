@@ -83,47 +83,76 @@ const serviceAreas = [
 ];
 
 const faqs = [
-  { question: 'What Does an Excavation Contractor Do?', answer: 'An excavation contractor prepares and changes ground for construction, drainage, utilities, foundations, access, septic work, and other property projects. D&D Land Works handles excavation, clearing, grading, trenching, driveway repair, septic work, and related site preparation throughout Lane County.' },
-  { question: 'Does D&D Land Works Handle Septic Excavation?', answer: 'Yes. D&D Land Works handles septic installation and repair. D&D Land Works holds DEQ certification (PLC# 39996) for septic work. Excavation is part of most septic projects, including system installation, repair, and access work. The scope depends on the property, existing system conditions, site access, and applicable DEQ requirements.' },
+  { question: 'What Does an Excavation Contractor Do?', answer: 'An excavation contractor prepares and changes ground for construction, drainage, utilities, foundations, access, septic work, and other property projects. D&D LandWorks handles excavation, clearing, grading, trenching, driveway repair, septic work, and related site preparation throughout Lane County.' },
+  { question: 'Does D&D LandWorks Handle Septic Excavation?', answer: 'Yes. D&D LandWorks handles septic installation and repair. D&D LandWorks holds DEQ certification (PLC# 39996) for septic work. Excavation is part of most septic projects, including system installation, repair, and access work. The scope depends on the property, existing system conditions, site access, and applicable DEQ requirements.' },
   { question: 'What Should I Have Ready Before Requesting an Estimate?', answer: 'It helps to know the property location, the type of work you need — site preparation, grading, foundation excavation, drainage, utility trenching, driveway repair, septic, or slope work — existing access conditions, and any project timing you\'re working around. If you have plans or project documents, those can help clarify the scope, but you can start by telling us about the property and the work you need.' },
-  { question: 'Is D&D Land Works Licensed and Bonded?', answer: 'Yes. D&D Land Works is licensed and bonded in Oregon under Construction Contractors Board license #261742. Customers can verify Oregon contractor licensing through the Oregon CCB\'s official license lookup before hiring an excavation contractor for their project.' },
-  { question: 'Does D&D Land Works Provide Free Estimates?', answer: 'Yes. D&D Land Works provides free estimates for excavation and site preparation projects. The estimate can be based on the property\'s existing conditions, access, planned work, excavation requirements, drainage, utilities, and other factors affecting the project scope.' },
+  { question: 'Is D&D LandWorks Licensed and Bonded?', answer: 'Yes. D&D LandWorks is licensed and bonded in Oregon under Construction Contractors Board license #261742. Customers can verify Oregon contractor licensing through the Oregon CCB\'s official license lookup before hiring an excavation contractor for their project.' },
+  { question: 'Does D&D LandWorks Provide Free Estimates?', answer: 'Yes. D&D LandWorks provides free estimates for excavation and site preparation projects. The estimate can be based on the property\'s existing conditions, access, planned work, excavation requirements, drainage, utilities, and other factors affecting the project scope.' },
 ];
 
 const recentWork = [
-  { src: '/cat-excavator-road-pond-project-lane-county-oregon.webp', alt: 'CAT excavator on road and pond site prep project — D&D Land Works, Lane County OR' },
-  { src: '/completed-driveway-gravel-installation-foxx-eugene-oregon.webp', alt: 'Completed gravel and concrete driveway installation — D&D Land Works, Eugene OR' },
-  { src: '/gravel-driveway-grading-completed-lane-county-oregon.webp', alt: 'Finished gravel driveway grading project — D&D Land Works, Lane County OR' },
-  { src: '/mobile-home-pad-site-preparation-harrisburg-oregon.webp', alt: 'Mobile home pad site preparation with weed barrier — D&D Land Works, Harrisburg OR' },
-  { src: '/gravel-pad-grading-skid-steer-springfield-oregon.webp', alt: 'Gravel pad grading with CAT skid steer — D&D Land Works, Springfield OR' },
-  { src: '/sewer-utility-trenching-lane-county-oregon.webp', alt: 'Sewer utility trench and pipe installation — D&D Land Works, Lane County OR' },
+  { src: '/cat-excavator-road-pond-project-lane-county-oregon.webp', alt: 'CAT excavator on road and pond site prep project — D&D LandWorks, Lane County OR' },
+  { src: '/completed-driveway-gravel-installation-foxx-eugene-oregon.webp', alt: 'Completed gravel and concrete driveway installation — D&D LandWorks, Eugene OR' },
+  { src: '/gravel-driveway-grading-completed-lane-county-oregon.webp', alt: 'Finished gravel driveway grading project — D&D LandWorks, Lane County OR' },
+  { src: '/mobile-home-pad-site-preparation-harrisburg-oregon.webp', alt: 'Mobile home pad site preparation with weed barrier — D&D LandWorks, Harrisburg OR' },
+  { src: '/gravel-pad-grading-skid-steer-springfield-oregon.webp', alt: 'Gravel pad grading with CAT skid steer — D&D LandWorks, Springfield OR' },
+  { src: '/sewer-utility-trenching-lane-county-oregon.webp', alt: 'Sewer utility trench and pipe installation — D&D LandWorks, Lane County OR' },
 ];
 
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'GeneralContractor',
   additionalType: 'https://schema.org/HomeAndConstructionBusiness',
-  '@id': 'https://www.ddlandworks.com/#business',
+  '@id': 'https://ddlandworksllc.com/#business',
   name: 'D&D Land Works',
-  url: 'https://www.ddlandworks.com/',
+  url: 'https://ddlandworksllc.com/',
   telephone: '+1-541-401-8726',
   email: 'david@ddlandworks.com',
   founder: { '@type': 'Person', name: 'David Deggelman' },
-  identifier: { '@type': 'PropertyValue', propertyID: 'Oregon CCB License', value: '261742' },
-  hasCredential: {
-    '@type': 'EducationalOccupationalCredential',
-    
-    
-    
+  identifier: [
+    { '@type': 'PropertyValue', propertyID: 'Oregon CCB License', value: '261742' },
+    { '@type': 'PropertyValue', propertyID: 'Oregon DEQ Sewage Disposal License', value: 'PLC# 39996' },
+  ],
+  hasCredential: [
+    {
+      '@type': 'EducationalOccupationalCredential',
+      name: 'Oregon Contractor License',
+      credentialCategory: 'license',
+      recognizedBy: { '@type': 'Organization', name: 'Oregon Construction Contractors Board', url: 'https://www.oregon.gov/ccb/' },
+      identifier: 'CCB #261742',
+    },
+    {
+      '@type': 'EducationalOccupationalCredential',
+      name: 'Oregon DEQ Sewage Disposal Service License',
+      credentialCategory: 'license',
+      recognizedBy: { '@type': 'Organization', name: 'Oregon Department of Environmental Quality' },
+      identifier: 'PLC# 39996',
+    },
+  ],
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Springfield',
+    addressRegion: 'OR',
+    addressCountry: 'US',
   },
-  address: { '@type': 'PostalAddress', addressRegion: 'OR', addressCountry: 'US' },
-  areaServed: ['Lane County, Oregon', 'Eugene, Oregon', 'Springfield, Oregon', 'Cottage Grove, Oregon', 'Junction City, Oregon', 'Creswell, Oregon', 'Veneta, Oregon', 'Florence, Oregon', 'Oakridge, Oregon', 'Coburg, Oregon', 'Lowell, Oregon'],
+  areaServed: [
+    { '@type': 'City', name: 'Eugene', containedInPlace: { '@type': 'State', name: 'Oregon' } },
+    { '@type': 'City', name: 'Springfield', containedInPlace: { '@type': 'State', name: 'Oregon' } },
+    { '@type': 'AdministrativeArea', name: 'Lane County, Oregon' },
+  ],
+  priceRange: '$$',
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: '07:00',
+    closes: '18:00',
+  },
 };
 ---
 
 <BaseLayout
-  title="D&D Land Works | Excavation Contractor in Lane County, Oregon"
-  description="D&D Land Works is a licensed excavation contractor serving Lane County, Oregon. Site prep, grading, land clearing, septic, and drainage. CCB #261742. Call 541-401-8726 for a free estimate."
+  title="D&D LandWorks | Excavation Contractor in Lane County, Oregon"
+  description="D&D LandWorks is a licensed excavation contractor serving Lane County, Oregon. Site prep, grading, land clearing, septic, and drainage. CCB #261742. Call 541-401-8726 for a free estimate."
 >
 
   <!-- ─── HERO ──────────────────────────────────────────────────────────── -->
@@ -131,7 +160,7 @@ const businessSchema = {
     eyebrow="Lane County, OR"
     headline="Licensed Excavation Contractor"
     headlineAccent="in Lane County, Oregon"
-    subheadline="D&D Land Works is a licensed excavation contractor serving Eugene and Lane County, Oregon. We handle site preparation, grading, land clearing, foundation excavation, drainage, utility excavation, trenching, septic work, driveway repair, and slope stabilization for residential and commercial properties."
+    subheadline="D&D LandWorks is a licensed excavation contractor serving Eugene and Lane County, Oregon. We handle site preparation, grading, land clearing, foundation excavation, drainage, utility excavation, trenching, septic work, driveway repair, and slope stabilization for residential and commercial properties."
     primaryCta={{ label: 'Request a Free Estimate', href: '/contact' }}
     secondaryCta={{ label: 'Our Services', href: '#services' }}
     backgroundImages={['/hero-excavator-pond.webp']}
@@ -150,14 +179,14 @@ const businessSchema = {
 
       <!-- Text -->
       <div>
-        <p class="section-label text-accent-dark mb-6">About D&amp;D Land Works</p>
+        <p class="section-label text-accent-dark mb-6">About D&amp;D LandWorks</p>
         <h2 class="font-display leading-[1.05] text-[clamp(2.2rem,5vw,3.5rem)] text-ink">
           <span class="block font-light">Owner-Operated Excavation</span>
           <span class="block font-semibold">Contractor Serving Lane County</span>
         </h2>
         <div class="mt-6 flex flex-col gap-4 text-ink/70 leading-relaxed">
           <p>David Deggelman works directly with property owners to understand what needs to be done. Every property is different. The ground, access, drainage, slope, and existing work can all change the job. We look at those conditions before deciding what work is needed.</p>
-          <p>D&D Land Works helps with excavation and site work across Lane County. This includes site preparation, brush clearing, grading, foundation excavation, drainage excavation, utility excavation, trenching, septic work, driveway repair, and slope stabilization.</p>
+          <p>D&D LandWorks helps with excavation and site work across Lane County. This includes site preparation, brush clearing, grading, foundation excavation, drainage excavation, utility excavation, trenching, septic work, driveway repair, and slope stabilization.</p>
           <p>We work with homeowners, property owners, builders, and commercial customers in Eugene, Springfield, Cottage Grove, Junction City, Creswell, Veneta, Florence, Oakridge, Coburg, Lowell, and nearby Lane County communities. If you are not sure what your property needs, we can look at the site and talk through the work with you.</p>
         </div>
         <ul class="mt-7 flex flex-col gap-3">
@@ -176,14 +205,14 @@ const businessSchema = {
             </li>
           ))}
         </ul>
-        <a href="/about" class="btn btn-cta mt-8 inline-flex">Learn More About D&amp;D Land Works</a>
+        <a href="/about" class="btn btn-cta mt-8 inline-flex">Learn More About D&amp;D LandWorks</a>
       </div>
 
       <!-- Image -->
       <div class="relative">
         <img
           src="/project-site-excavation.webp"
-          alt="David Deggelman, owner of D&D Land Works, operating excavation equipment in Lane County Oregon"
+          alt="David Deggelman, owner of D&D LandWorks, operating excavation equipment in Lane County Oregon"
           class="w-full rounded-(--radius-brand-card) object-cover aspect-4/3"
           loading="lazy"
         />
@@ -217,7 +246,7 @@ const businessSchema = {
             <span class="block font-semibold">Site Preparation Services</span>
           </h2>
           <p class="text-white/60 text-base leading-relaxed max-w-md">
-            Every property has different ground, access and drainage. D&D Land Works handles excavation and site work at any scale — from a single trench to full-site clearing, grading and foundation work.
+            Every property has different ground, access and drainage. D&D LandWorks handles excavation and site work at any scale — from a single trench to full-site clearing, grading and foundation work.
           </p>
         </div>
       </div>
@@ -362,7 +391,7 @@ const businessSchema = {
         <p class="section-label text-accent-light mb-6">What They Say</p>
         <h2 class="font-display leading-[1.05] text-[clamp(2rem,4.5vw,3rem)] text-white">
           <span class="block font-light">What customers</span>
-          <span class="block font-semibold">say about D&amp;D Land Works.</span>
+          <span class="block font-semibold">say about D&amp;D LandWorks.</span>
         </h2>
       </div>
 
@@ -400,7 +429,7 @@ const businessSchema = {
             <span class="block font-semibold">Throughout Lane County, Oregon</span>
           </h2>
           <p class="text-ink/60 text-sm leading-relaxed mb-8 max-w-sm">
-            D&D Land Works provides excavation, grading, and site preparation for residential and commercial properties across Lane County, including Eugene, Springfield, Cottage Grove, Junction City, Creswell, Veneta, Florence, Oakridge, Coburg, and Lowell.
+            D&D LandWorks provides excavation, grading, and site preparation for residential and commercial properties across Lane County, including Eugene, Springfield, Cottage Grove, Junction City, Creswell, Veneta, Florence, Oakridge, Coburg, and Lowell.
           </p>
           <div class="flex flex-wrap gap-2 mb-8">
             {serviceAreas.map((area) => (
@@ -417,7 +446,7 @@ const businessSchema = {
 
         <div class="overflow-hidden rounded-(--radius-brand-card) border border-cream-border shadow-sm min-h-[400px]">
           <iframe
-            title="D&D Land Works service area — Lane County, Oregon"
+            title="D&D LandWorks service area — Lane County, Oregon"
             src="https://maps.google.com/maps?q=Lane+County,+Oregon&z=9&output=embed"
             width="100%"
             height="100%"
@@ -499,10 +528,10 @@ const businessSchema = {
         <p class="section-label text-accent-light mb-6">Free Estimate</p>
         <h2 class="font-display leading-[1.05] text-[clamp(2rem,4.5vw,3rem)] text-white mb-6">
           <span class="block font-light">Get a Free Estimate</span>
-          <span class="block font-semibold">From D&amp;D Land Works</span>
+          <span class="block font-semibold">From D&amp;D LandWorks</span>
         </h2>
         <p class="text-white/65 text-sm leading-relaxed mb-8 max-w-sm">
-          Planning excavation, site preparation, grading, land clearing, drainage, trenching, foundation excavation, driveway repair, or septic work in Lane County? Contact D&D Land Works to discuss your property and project scope.
+          Planning excavation, site preparation, grading, land clearing, drainage, trenching, foundation excavation, driveway repair, or septic work in Lane County? Contact D&D LandWorks to discuss your property and project scope.
         </p>
         <div class="flex flex-col gap-3">
           <a href="tel:5414018726" class="flex items-center gap-3 group">
