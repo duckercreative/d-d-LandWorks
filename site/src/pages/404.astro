@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page Not Found | D&D Land Works"
+  description="The page you're looking for doesn't exist. Return to D&D Land Works — excavation contractor in Lane County, Oregon."
+  noindex={true}
+>
+  <section class="bg-white py-24 md:py-40 text-center px-4">
+    <div class="mx-auto max-w-xl">
+      <span class="font-display font-black text-7xl text-brand-blue">404</span>
+      <h1 class="mt-4 font-display font-black uppercase tracking-tight text-3xl text-ink md:text-4xl">Page Not Found</h1>
+      <p class="mt-4 text-slate-600 leading-relaxed">
+        The page you're looking for doesn't exist or has moved. Head back to the homepage or browse our services.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="/" class="btn btn-cta">Back to Home</a>
+        <a href="/contact" class="btn btn-outline">Get a Free Estimate</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
