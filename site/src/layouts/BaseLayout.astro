@@ -11,7 +11,7 @@ interface Props {
 }
 
 const { title, description, ogImage = '/logo.png', noindex = false } = Astro.props;
-const canonicalURL = new URL(Astro.url.pathname, 'https://ddlandworksllc.com').toString();
+const canonicalURL = new URL(Astro.url.pathname, 'https://www.ddlandworksllc.com').toString();
 ---
 
 <!doctype html>
@@ -30,20 +30,21 @@ const canonicalURL = new URL(Astro.url.pathname, 'https://ddlandworksllc.com').t
 		<meta property="og:url" content={canonicalURL} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
-		<meta property="og:image" content={`https://ddlandworksllc.com${ogImage}`} />
+		<meta property="og:image" content={`https://www.ddlandworksllc.com${ogImage}`} />
 		<meta property="og:site_name" content="D&D Land Works" />
 		<!-- Twitter Card -->
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
-		<meta name="twitter:image" content={`https://ddlandworksllc.com${ogImage}`} />
+		<meta name="twitter:image" content={`https://www.ddlandworksllc.com${ogImage}`} />
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 	</head>
 	<body class="bg-white text-ink font-body antialiased">
+		<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-brand-blue focus:text-white focus:rounded focus:text-sm focus:font-semibold">Skip to content</a>
 		<Header />
-		<main>
+		<main id="main-content">
 			<slot />
 		</main>
 		<Footer />

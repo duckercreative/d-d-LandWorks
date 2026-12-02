@@ -2,4 +2,32 @@ User-agent: *
 Allow: /
 Disallow: /land-clearing-services-eugene-oregon-v2
 
+# AI search crawlers — allowed (agency default for local service businesses)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
 Sitemap: https://ddlandworksllc.com/sitemap-index.xml

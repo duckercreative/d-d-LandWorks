@@ -7,10 +7,12 @@ import { posts, images } from '../../data/blog-posts';
 import type { BlogPost } from '../../data/blog-posts';
 
 export function getStaticPaths() {
-  return posts.map((post) => ({
-    params: { slug: post.slug },
-    props: { post },
-  }));
+  return posts
+    .filter((post) => !post.draft)
+    .map((post) => ({
+      params: { slug: post.slug },
+      props: { post },
+    }));
 }
 
 const { post } = Astro.props as { post: BlogPost };
@@ -37,6 +39,9 @@ const shareText = encodeURIComponent(post.title);
 						{post.category}
 					</span>
 					<span class="text-sm text-slate-500">{post.date}</span>
+					{post.author && (
+						<span class="text-sm text-slate-500">by <strong class="text-ink">{post.author}</strong></span>
+					)}
 				</div>
 				<p class="mt-5 text-lg text-slate-700 leading-relaxed">
 					{post.excerpt}

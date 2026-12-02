@@ -103,12 +103,22 @@ const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'GeneralContractor',
   additionalType: 'https://schema.org/HomeAndConstructionBusiness',
-  '@id': 'https://ddlandworksllc.com/#business',
-  name: 'D&D Land Works',
-  url: 'https://ddlandworksllc.com/',
+  '@id': 'https://www.ddlandworksllc.com/#business',
+  name: 'D&D Land Works LLC',
+  url: 'https://www.ddlandworksllc.com/',
   telephone: '+1-541-401-8726',
   email: 'david@ddlandworks.com',
+  image: 'https://www.ddlandworksllc.com/hero-excavator-pond.webp',
+  logo: {
+    '@type': 'ImageObject',
+    url: 'https://www.ddlandworksllc.com/logo.png',
+    width: 588,
+    height: 252,
+  },
   founder: { '@type': 'Person', name: 'David Deggelman' },
+  sameAs: [
+    'https://www.facebook.com/profile.php?id=61592050436812',
+  ],
   identifier: [
     { '@type': 'PropertyValue', propertyID: 'Oregon CCB License', value: '261742' },
     { '@type': 'PropertyValue', propertyID: 'Oregon DEQ Sewage Disposal License', value: 'PLC# 39996' },
@@ -147,6 +157,15 @@ const businessSchema = {
     opens: '07:00',
     closes: '18:00',
   },
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': 'https://www.ddlandworksllc.com/#website',
+  name: 'D&D Land Works',
+  url: 'https://www.ddlandworksllc.com/',
+  publisher: { '@id': 'https://www.ddlandworksllc.com/#business' },
 };
 ---
 
@@ -583,3 +602,4 @@ const businessSchema = {
 </BaseLayout>
 
 <script type="application/ld+json" set:html={JSON.stringify(businessSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />

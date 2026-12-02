@@ -19,7 +19,7 @@ const {
   phone = '541-401-8726',
   ctaLabel = 'Meet David',
   ctaHref = '/about',
-  eyebrow = 'About D&amp;D Land Works',
+  eyebrow = 'About D&amp;D LandWorks',
   headlineHtml = 'Lane County\'s Owner-Operated <span class="text-brand-blue">Excavation &amp; Site Prep</span> Team',
   descriptionHtml,
 } = Astro.props;
@@ -40,7 +40,7 @@ const phoneHref = `tel:${phone.replace(/[^0-9]/g, '')}`;
 				<div class="relative aspect-square overflow-hidden rounded-(--radius-brand-card) shadow-lg sm:aspect-4/5">
 					<img
 						src="/service-site-preparation.webp"
-						alt="D&D Land Works excavation equipment on a job site in Lane County, Oregon"
+						alt="D&D LandWorks excavation equipment on a job site in Lane County, Oregon"
 						class="h-full w-full object-cover"
 						loading="lazy"
 					/>
@@ -71,7 +71,7 @@ const phoneHref = `tel:${phone.replace(/[^0-9]/g, '')}`;
 					<div class="mt-5 flex flex-col gap-4 text-slate-700 leading-relaxed" set:html={descriptionHtml} />
 				) : (
 					<p class="mt-5 text-slate-700 leading-relaxed">
-						David Deggelman owns D&amp;D Land Works and runs the equipment himself, no sales team, no
+						David Deggelman owns D&amp;D LandWorks and runs the equipment himself, no sales team, no
 						subcontracted crew you've never met. Licensed and bonded under Oregon
 						<span class="font-semibold text-ink">CCB #261742</span>, and
 						DEQ certified (PLC# 39996) for septic installation and repair, we

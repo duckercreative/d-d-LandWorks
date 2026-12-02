@@ -4,9 +4,10 @@ import Hero from '../../components/Hero.astro';
 import CTABlock from '../../components/CTABlock.astro';
 import { posts, images } from '../../data/blog-posts';
 
+const publishedPosts = posts.filter((p) => !p.draft);
 const pageSize = 6;
-const pages = Array.from({ length: Math.ceil(posts.length / pageSize) }, (_, i) =>
-  posts.slice(i * pageSize, i * pageSize + pageSize)
+const pages = Array.from({ length: Math.ceil(publishedPosts.length / pageSize) }, (_, i) =>
+  publishedPosts.slice(i * pageSize, i * pageSize + pageSize)
 );
 ---
 
@@ -23,7 +24,7 @@ const pages = Array.from({ length: Math.ceil(posts.length / pageSize) }, (_, i) 
 		<div class="mt-2">
 			{pages.map((page, i) => (
 				<div class="blog-page grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-page={i} style={i === 0 ? '' : 'display:none'}>
-					{page.map((post) => (
+					{page.map((post: import('../../data/blog-posts').BlogPost) => (
 						<a href={`/blog/${post.slug}`} class="card overflow-hidden p-0 block hover:shadow-md hover:border-brand-blue transition-all group">
 							<img
 								src={post.image}
