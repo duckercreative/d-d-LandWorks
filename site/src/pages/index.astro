@@ -103,15 +103,15 @@ const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'GeneralContractor',
   additionalType: 'https://schema.org/HomeAndConstructionBusiness',
-  '@id': 'https://www.ddlandworksllc.com/#business',
+  '@id': 'https://ddlandworksllc.com/#business',
   name: 'D&D Land Works LLC',
-  url: 'https://www.ddlandworksllc.com/',
+  url: 'https://ddlandworksllc.com/',
   telephone: '+1-541-401-8726',
   email: 'david@ddlandworks.com',
-  image: 'https://www.ddlandworksllc.com/hero-excavator-pond.webp',
+  image: 'https://ddlandworksllc.com/hero-excavator-pond.webp',
   logo: {
     '@type': 'ImageObject',
-    url: 'https://www.ddlandworksllc.com/logo.png',
+    url: 'https://ddlandworksllc.com/logo.png',
     width: 588,
     height: 252,
   },
@@ -170,10 +170,10 @@ const businessSchema = {
 const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  '@id': 'https://www.ddlandworksllc.com/#website',
+  '@id': 'https://ddlandworksllc.com/#website',
   name: 'D&D Land Works',
-  url: 'https://www.ddlandworksllc.com/',
-  publisher: { '@id': 'https://www.ddlandworksllc.com/#business' },
+  url: 'https://ddlandworksllc.com/',
+  publisher: { '@id': 'https://ddlandworksllc.com/#business' },
 };
 ---
 
@@ -611,3 +611,4 @@ const websiteSchema = {
 
 <script type="application/ld+json" set:html={JSON.stringify(businessSchema)} />
 <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+
