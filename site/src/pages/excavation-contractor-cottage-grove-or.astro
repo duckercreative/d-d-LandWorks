@@ -9,12 +9,12 @@ const factsBar = [
 ];
 
 const services = [
-  { num: '01', title: 'Site Preparation', desc: 'Clearing, excavation and grading to create a workable area for the next stage.', href: '/site-preparation-contractor-eugene-or' },
-  { num: '02', title: 'Land Grading', desc: 'Reshaping uneven ground or adding slope to fit the planned use.', href: '/land-grading-services-eugene-or' },
-  { num: '03', title: 'Land Clearing', desc: 'Brush, trees and debris removed so the ground can be prepared.', href: '/land-clearing-services-eugene-or' },
-  { num: '04', title: 'Drainage Excavation', desc: 'A path for water, planned around your ground, slope and runoff.', href: '/drainage-installation-eugene-or' },
-  { num: '05', title: 'Septic Excavation', desc: 'Excavation for septic installs and repairs. DEQ Certified (PLC# 39996).', href: '/septic-installation-lane-county-or' },
-  { num: '06', title: 'Trenching', desc: 'Narrow runs for water, sewer, conduit, irrigation and drainage.', href: '/trenching-services-eugene-or' },
+  { num: '01', title: 'Site Preparation', desc: 'Clearing, excavation and grading to create a workable area. South Lane County rural lots often need more prep than a city lot — clearing first, then shape the ground for what goes on it.', href: '/site-preparation-contractor-eugene-or' },
+  { num: '02', title: 'Land Grading', desc: 'Reshaping uneven ground or adjusting slope for drainage, building pads, or driveways. Rural parcels near Cottage Grove often have natural slope that needs regrading before construction.', href: '/land-grading-services-eugene-or' },
+  { num: '03', title: 'Land Clearing', desc: 'Brush, trees and debris removed before ground prep can start. Properties off Row River Road and rural parcels south of Cottage Grove typically need clearing before anything else.', href: '/land-clearing-services-eugene-or' },
+  { num: '04', title: 'Drainage Excavation', desc: 'French drains, swales, and channels to move water away from homes and driveways. Lane County clay holds water — drainage work is common on south county properties.', href: '/drainage-installation-eugene-or' },
+  { num: '05', title: 'Septic Excavation', desc: 'Excavation for septic installs and repairs. Many Cottage Grove properties are on rural parcels without city sewer — D&D is DEQ Certified (PLC# 39996) for septic installation and repair.', href: '/septic-installation-lane-county-or' },
+  { num: '06', title: 'Trenching', desc: 'Narrow runs for water lines, sewer laterals, electrical conduit, irrigation, and drainage on rural and residential properties.', href: '/trenching-services-eugene-or' },
 ];
 
 const checklistItems = [
@@ -99,7 +99,7 @@ const bentoFeatures = [
 
 const areaLinks = [
   { label: 'Eugene', href: '/excavation-contractor-eugene-or' },
-  { label: 'Springfield', href: '/site-preparation-contractor-springfield-or' },
+  { label: 'Springfield', href: '/excavation-contractor-springfield-or' },
   { label: 'Creswell', href: '/excavation-contractor-creswell-or' },
   { label: 'Lowell', href: '/excavation-contractor-lowell-or' },
   { label: 'Oakridge', href: '/locations/oakridge/' },
@@ -112,23 +112,27 @@ const areaLinks = [
 const faqs = [
   {
     question: 'Do you provide excavation in Cottage Grove?',
-    answer: 'Yes. D&D Land Works provides excavation and related site work across Cottage Grove and the surrounding area, from our base in nearby Springfield.',
+    answer: 'Yes. D&D Land Works provides excavation and site prep in Cottage Grove and the surrounding south Lane County area. Call 541-401-8726 to discuss your property.',
   },
   {
-    question: 'What affects excavation cost?',
-    answer: 'Project size, digging depth, ground conditions, slope, access, clearing, hauling, drainage needs, septic work and overall site complexity.',
+    question: 'How far is D&D Land Works from Cottage Grove?',
+    answer: 'About 20 minutes north on I-5 from our Springfield base. Cottage Grove and the surrounding south Lane County area are part of our regular service area — same crew, same schedule.',
   },
   {
-    question: 'Can you excavate for septic work?',
-    answer: 'Yes. D&D handles excavation for applicable septic projects. D&D Land Works holds DEQ certification (PLC# 39996). Septic design and approval are separate parts of the project.',
+    question: 'Do you work on rural properties near Cottage Grove?',
+    answer: 'Yes. Many properties in the Cottage Grove area are rural parcels — larger lots, natural slope, some without city water or sewer. We look at each site on its own before quoting.',
   },
   {
-    question: 'Do you provide free estimates?',
-    answer: 'Yes. Free estimates for excavation and site work projects in Cottage Grove, based on an on-site look at the property.',
+    question: 'Can you excavate for septic work near Cottage Grove?',
+    answer: 'Yes. Many Cottage Grove-area properties are on rural lots without city sewer. D&D holds DEQ certification (PLC# 39996) for septic installation and repair. We handle the excavation — tank placement, drainfield prep, and related ground work. Septic design and permits are separate.',
   },
   {
-    question: 'Where is D&D Land Works based?',
-    answer: 'Springfield, Oregon, about 20 minutes north of Cottage Grove on I-5. We work throughout Lane County.',
+    question: 'What affects excavation cost in Cottage Grove?',
+    answer: 'Project size, digging depth, ground conditions, slope, access, clearing needs, septic work, and overall site complexity. Rural parcels typically have more variables than a city lot. Free estimates, always.',
+  },
+  {
+    question: 'Do you provide free estimates in Cottage Grove?',
+    answer: 'Yes. David walks every property before quoting. Free estimates for excavation and site work projects in Cottage Grove, based on an on-site visit.',
   },
 ];
 
@@ -172,7 +176,7 @@ const schema = {
       ],
       hasCredential: [
         { '@type': 'EducationalOccupationalCredential', credentialCategory: 'License', name: 'Oregon CCB License #261742' },
-        
+        { '@type': 'EducationalOccupationalCredential', credentialCategory: 'Certification', name: 'Oregon DEQ Sewage Disposal Service License — PLC# 39996' },
       ],
     },
     {
@@ -196,13 +200,13 @@ const schema = {
 ---
 
 <LocationPageTemplate
-  pageTitle="Excavation Contractor in Cottage Grove, OR | D&D Land Works"
-  pageDescription="D&D Land Works provides excavation, land clearing, grading, drainage, and septic site work in Cottage Grove, OR. CCB #261742. Free estimates."
+  pageTitle="Excavation Contractor Cottage Grove, OR | D&D Land Works | CCB #261742"
+  pageDescription="Excavation, land clearing, grading, drainage, and DEQ Certified septic work in Cottage Grove, OR. Licensed & bonded CCB #261742. Call 541-401-8726."
   schema={schema}
   cityState="Cottage Grove, Oregon"
   heroH1Light="Excavation contractor"
   heroH1Bold="in Cottage Grove, Oregon"
-  heroSub="Foundation digging, trenching, utility, drainage and septic excavation from one licensed, bonded contractor. David walks every Cottage Grove site before quoting."
+  heroSub="Cottage Grove and south Lane County excavation from a licensed, bonded contractor based 20 minutes north in Springfield. Rural parcels, land clearing, drainage, and DEQ Certified septic. David walks every site before quoting."
   heroImage="/service-site-preparation.webp"
   factsBar={factsBar}
   breadcrumbLabel="Cottage Grove"
@@ -210,8 +214,8 @@ const schema = {
   introH2Light="Excavation for homes and"
   introH2Bold="businesses in Cottage Grove"
   davidQuote="I walk every site in person before I quote it."
-  introPara1="Most building and land projects in Cottage Grove start with an excavation call. D&D Land Works handles the digging, trenching and earth-moving that comes before a foundation gets poured, a utility gets connected or a drainage problem gets fixed."
-  introPara2="Some jobs are a foundation footprint on a lot that's already cleared. Others start with brush on raw ground. Some are small: a water line trench, a French drain beside a crawl space, or a drainfield dig on a rural parcel outside municipal sewer."
+  introPara1="Most building and land projects in Cottage Grove start with excavation. D&D Land Works handles the digging, clearing, and earth-moving that comes before a foundation gets poured, a utility gets connected, or a drainage problem gets fixed. The shop is in Springfield — about 20 minutes north on I-5 — close enough that south Lane County runs on the same schedule as work in town."
+  introPara2="Properties in the Cottage Grove area vary. Some are cleared lots ready to build. Others are rural parcels off Row River Road or south of town — brush-covered, sloped, and without city sewer. Rural properties often need land clearing first, then grading, then excavation. Many also need septic work: D&D holds DEQ certification (PLC# 39996) for installation and repair."
   introImage="/project-excavation-bucket.webp"
   servicesEyebrow="Our services"
   servicesH2Light="What does excavation"
@@ -236,7 +240,7 @@ const schema = {
   areaEyebrow="Our service area"
   areaH2Light="Excavation in Cottage Grove"
   areaH2Bold="and Lane County"
-  areaDesc="Based in Springfield and working south down I-5 into Cottage Grove and the surrounding rural parcels. Nearby areas we also serve:"
+  areaDesc="Based in Springfield and serving Cottage Grove, the Row River corridor, and surrounding south Lane County rural parcels. Nearby areas we also serve:"
   areaLinks={areaLinks}
   faqH2Light="Excavation in Cottage Grove:"
   faqH2Bold="common questions"
@@ -246,6 +250,6 @@ const schema = {
   ctaEyebrow="Talk with David"
   ctaH2Light="Need excavation work"
   ctaH2Bold="in Cottage Grove?"
-  ctaSub="Not sure what kind of excavation you need? Tell David what you want to do, where the work is and what problem you're solving. Free estimates, no obligation."
+  ctaSub="Rural lot, cleared parcel, or in-town property — tell David what you want to do and where the work is. Free estimates, no obligation. Call 541-401-8726."
   ctaImage="/service-site-preparation.webp"
 />
