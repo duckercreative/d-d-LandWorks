@@ -12,6 +12,10 @@ export default defineConfig({
       filter: (page) =>
         !page.includes('/land-clearing-services-eugene-oregon-v2') &&
         !page.includes('/services/'),
+      serialize(item) {
+        item.lastmod = new Date().toISOString().split('T')[0];
+        return item;
+      },
     }),
   ],
   redirects: {
