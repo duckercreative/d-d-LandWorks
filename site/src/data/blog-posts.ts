@@ -124,7 +124,7 @@ export const posts: BlogPost[] = [
         heading: 'How to Get a Real Number for Your Property',
         paragraphs: [
           'The only way to get an accurate excavation estimate is to have someone walk the site. A satellite photo can show approximate lot size, but it cannot tell you soil conditions, existing utilities, actual slope, or access constraints. These are the variables that determine whether a job takes one day or four.',
-          'D&D Land Works provides free on-site estimates for excavation and site prep projects in Lane County. David walks the property, reviews the scope, and provides a number based on what\'s actually there. No phone quotes, no guessing from Google Maps. Call 541-401-8726 to schedule.',
+          'D&D LandWorks provides free on-site estimates for excavation and site prep projects in Lane County. David walks the property, reviews the scope, and provides a number based on what\'s actually there. No phone quotes, no guessing from Google Maps. Call 541-401-8726 to schedule.',
         ],
       },
     ],
