@@ -5,27 +5,28 @@ const areaGroups = [
   {
     label: 'Primary Coverage',
     cities: [
-      { city: 'Eugene', href: '/excavation-contractor-eugene-or', desc: 'Excavation, grading, site prep, drainage, and land clearing in Eugene, OR.' },
-      { city: 'Springfield', href: '/excavation-contractor-springfield-or', desc: 'Site preparation, excavation, and grading services in Springfield, OR.' },
-      { city: 'Lane County', href: '/service-area', desc: 'Full service coverage throughout Lane County, Oregon.' },
+      { city: 'Eugene', href: '/locations/eugene/', excavatorHref: '/excavation-contractor-eugene-or/', desc: 'Excavation, grading, site prep, drainage, and land clearing in Eugene, OR.' },
+      { city: 'Springfield', href: '/locations/springfield/', excavatorHref: '/excavation-contractor-springfield-or/', desc: 'Site preparation, excavation, and grading services in Springfield, OR.' },
+      { city: 'Corvallis', href: '/locations/corvallis/', excavatorHref: '/excavation-contractor-corvallis-or/', desc: 'Excavation and grading services in Corvallis, OR.' },
     ],
   },
   {
     label: 'Also Serving',
     cities: [
-      { city: 'Cottage Grove', href: '/excavation-contractor-cottage-grove-or', desc: 'Excavation and site prep in Cottage Grove, OR.' },
-      { city: 'Junction City', href: '/excavation-contractor-junction-city-or', desc: 'Grading, clearing, and excavation in Junction City, OR.' },
-      { city: 'Creswell', href: '/excavation-contractor-creswell-or', desc: 'Site preparation and excavation in Creswell, OR.' },
-      { city: 'Veneta', href: '/excavation-contractor-veneta-or', desc: 'Land clearing and grading in Veneta, OR.' },
+      { city: 'Cottage Grove', href: '/locations/cottage-grove/', excavatorHref: '/excavation-contractor-cottage-grove-or/', desc: 'Excavation and site prep in Cottage Grove, OR.' },
+      { city: 'Junction City', href: '/locations/junction-city/', excavatorHref: '/excavation-contractor-junction-city-or/', desc: 'Grading, clearing, and excavation in Junction City, OR.' },
+      { city: 'Creswell', href: '/locations/creswell/', excavatorHref: '/excavation-contractor-creswell-or/', desc: 'Site preparation and excavation in Creswell, OR.' },
+      { city: 'Veneta', href: '/locations/veneta/', excavatorHref: '/excavation-contractor-veneta-or/', desc: 'Land clearing and grading in Veneta, OR.' },
+      { city: 'Albany', href: '/locations/albany/', excavatorHref: '/excavation-contractor-albany-or/', desc: 'Excavation and site work in Albany, OR.' },
     ],
   },
   {
     label: 'Further Out',
     cities: [
-      { city: 'Florence', href: '/excavation-contractor-florence-or', desc: 'Excavation services in Florence, OR.' },
-      { city: 'Oakridge', href: '/locations/oakridge', desc: 'Site work in Oakridge, OR.' },
-      { city: 'Coburg', href: '/excavation-contractor-coburg-or', desc: 'Grading and excavation in Coburg, OR.' },
-      { city: 'Lowell', href: '/excavation-contractor-lowell-or', desc: 'Site preparation in Lowell, OR.' },
+      { city: 'Florence', href: '/locations/florence/', excavatorHref: '/excavation-contractor-florence-or/', desc: 'Excavation services in Florence, OR.' },
+      { city: 'Oakridge', href: '/locations/oakridge/', excavatorHref: '/excavation-contractor-eugene-or/', desc: 'Site work in Oakridge, OR.' },
+      { city: 'Coburg', href: '/locations/coburg/', excavatorHref: '/excavation-contractor-coburg-or/', desc: 'Grading and excavation in Coburg, OR.' },
+      { city: 'Lowell', href: '/locations/lowell/', excavatorHref: '/excavation-contractor-lowell-or/', desc: 'Site preparation in Lowell, OR.' },
     ],
   },
 ];
@@ -92,11 +93,18 @@ const areaGroups = [
           <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {group.cities.map((area) => (
               <div class="rounded-(--radius-brand-card) border border-slate-200 bg-slate-50 p-6">
-                <h3 class="font-display font-bold text-lg text-ink mb-2">{area.city}, OR</h3>
+                <h3 class="font-display font-bold text-lg text-ink mb-2">
+                  <a href={area.href} class="hover:text-accent-dark transition-colors">{area.city}, OR</a>
+                </h3>
                 <p class="text-sm text-slate-600 leading-relaxed mb-4">{area.desc}</p>
-                <a href={area.href} class="font-display font-semibold text-sm text-accent-dark border-b border-accent-dark pb-0.5 hover:text-accent transition-colors">
-                  View details →
-                </a>
+                <div class="flex flex-col gap-2">
+                  <a href={area.href} class="font-display font-semibold text-sm text-accent-dark border-b border-accent-dark pb-0.5 hover:text-accent transition-colors">
+                    {area.city} service area →
+                  </a>
+                  <a href={area.excavatorHref} class="font-display font-semibold text-sm text-ink/50 border-b border-ink/20 pb-0.5 hover:text-ink transition-colors">
+                    Excavation in {area.city} →
+                  </a>
+                </div>
               </div>
             ))}
           </div>
