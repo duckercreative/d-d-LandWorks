@@ -1,0 +1,60 @@
+---
+// GHL estimate form in a branded card: icon + heading, form, reassurance line.
+// The form's own heading is hidden in GHL custom CSS; this card supplies it.
+interface Props {
+  title?: string;
+  subtitle?: string;
+  bordered?: boolean;
+}
+
+const {
+  title = 'Request a Free Estimate',
+  subtitle = 'Free estimates across Lane County.',
+  bordered = false,
+} = Astro.props;
+
+const formId = 'IglytqtM9A0fDEvdPuOo';
+---
+
+<div
+  class:list={[
+    'bg-white rounded-3xl p-6 sm:p-8',
+    bordered ? 'border border-slate-200 shadow-sm' : 'shadow-2xl',
+  ]}
+>
+  <div class="mb-5 flex items-center gap-3">
+    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/10 text-accent" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2m-6 9 2 2 4-4" />
+      </svg>
+    </span>
+    <div>
+      <p class="font-display font-bold uppercase tracking-wide text-xl sm:text-2xl leading-tight text-ink">{title}</p>
+      <p class="text-sm text-slate-500">{subtitle}</p>
+    </div>
+  </div>
+
+  <iframe
+    src={`https://api.leadconnectorhq.com/widget/form/${formId}`}
+    style="width:100%;height:600px;border:none;overflow:hidden;"
+    id={`inline-${formId}`}
+    data-layout="{'id':'INLINE'}"
+    data-trigger-type="alwaysShow"
+    data-trigger-value=""
+    data-activation-type="alwaysActivated"
+    data-activation-value=""
+    data-deactivation-type="neverDeactivate"
+    data-deactivation-value=""
+    data-form-name="Website Form - Copy"
+    title="Request a free estimate from D&D Land Works"
+  ></iframe>
+  <script is:inline src="https://link.msgsndr.com/js/form_embed.js" defer></script>
+
+  <p class="mt-2 flex items-center gap-2 text-xs text-slate-500">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" />
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+    </svg>
+    David calls you back directly. No spam.
+  </p>
+</div>

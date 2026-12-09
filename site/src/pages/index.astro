@@ -178,6 +178,7 @@ const websiteSchema = {
   url: 'https://ddlandworksllc.com/',
   publisher: { '@id': 'https://ddlandworksllc.com/#business' },
 };
+import EstimateFormCard from '../components/EstimateFormCard.astro';
 ---
 
 <BaseLayout
@@ -590,22 +591,7 @@ const websiteSchema = {
       </div>
 
       <!-- Right: GHL form embed -->
-      <div class="bg-white rounded-(--radius-brand-card) shadow-2xl overflow-hidden">
-        <iframe
-          src="https://api.leadconnectorhq.com/widget/form/IglytqtM9A0fDEvdPuOo"
-          style="width:100%;height:650px;border:none;overflow:hidden;"
-          id="inline-IglytqtM9A0fDEvdPuOo"
-          data-layout="{'id':'INLINE'}"
-          data-trigger-type="alwaysShow"
-          data-trigger-value=""
-          data-activation-type="alwaysActivated"
-          data-activation-value=""
-          data-deactivation-type="neverDeactivate"
-          data-deactivation-value=""
-          data-form-name="Website Form - Copy"
-        ></iframe>
-        <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
-      </div>
+      <EstimateFormCard />
 
     </div>
   </section>

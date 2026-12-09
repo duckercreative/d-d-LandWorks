@@ -160,6 +160,7 @@ const {
   ctaH2Bold = 'Estimate From D&D LandWorks',
   ctaSub = 'Contact D&D LandWorks to discuss your property and project scope. We provide free on-site estimates for residential and commercial projects across Lane County, Oregon.',
 } = Astro.props;
+import EstimateFormCard from '../components/EstimateFormCard.astro';
 ---
 
 <BaseLayout title={pageTitle} description={pageDescription}>
@@ -531,22 +532,7 @@ const {
       </div>
 
       <!-- Form card -->
-      <div class="bg-white rounded-(--radius-brand-card) p-8 shadow-2xl">
-        <iframe
-          src="https://api.leadconnectorhq.com/widget/form/IglytqtM9A0fDEvdPuOo"
-          style="width:100%;height:650px;border:none;overflow:hidden;"
-          id="inline-IglytqtM9A0fDEvdPuOo"
-          data-layout="{'id':'INLINE'}"
-          data-trigger-type="alwaysShow"
-          data-trigger-value=""
-          data-activation-type="alwaysActivated"
-          data-activation-value=""
-          data-deactivation-type="neverDeactivate"
-          data-deactivation-value=""
-          data-form-name="Website Form - Copy"
-        ></iframe>
-        <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
-      </div>
+      <EstimateFormCard />
 
     </div>
   </section>
