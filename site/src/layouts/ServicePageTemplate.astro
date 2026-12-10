@@ -228,7 +228,7 @@ import EstimateFormCard from '../components/EstimateFormCard.astro';
   <section class="bg-white">
     <div class="mx-auto max-w-6xl px-6 sm:px-10 py-20 md:py-28 flex flex-col gap-14">
 
-      <div class="grid gap-8 lg:grid-cols-2 lg:items-start">
+      <div class="flex flex-col gap-8">
         <div class="flex flex-col gap-5">
           <div class="flex gap-3 items-center font-display font-semibold uppercase tracking-[0.22em] text-[0.875rem] text-accent-dark">
             <span class="w-10 h-[2px] bg-accent-dark shrink-0"></span>
@@ -238,9 +238,11 @@ import EstimateFormCard from '../components/EstimateFormCard.astro';
             <span class="block font-light">{ctxH2Light}</span>
             <span class="block font-semibold">{ctxH2Bold}</span>
           </h2>
-          {ctxIntro2 && <p class="text-lg leading-relaxed text-slate-600">{ctxIntro}</p>}
         </div>
-        <p class="text-lg leading-relaxed text-slate-600">{ctxIntro2 ?? ctxIntro}</p>
+        <div class="grid gap-8 lg:grid-cols-2">
+          <p class="text-lg leading-relaxed text-slate-600">{ctxIntro}</p>
+          {ctxIntro2 && <p class="text-lg leading-relaxed text-slate-600">{ctxIntro2}</p>}
+        </div>
       </div>
 
       <div class="relative grid gap-6 sm:grid-cols-2">
