@@ -157,8 +157,8 @@ const {
   faqH2Bold,
   faqs,
   ctaH2Light = 'Get a Free',
-  ctaH2Bold = 'Estimate From D&D LandWorks',
-  ctaSub = 'Contact D&D LandWorks to discuss your property and project scope. We provide free on-site estimates for residential and commercial projects across Lane County, Oregon.',
+  ctaH2Bold = 'Estimate From D&D Land Works',
+  ctaSub = 'Contact D&D Land Works to discuss your property and project scope. We provide free on-site estimates for residential and commercial projects across Lane County, Oregon.',
 } = Astro.props;
 import EstimateFormCard from '../components/EstimateFormCard.astro';
 ---
@@ -226,7 +226,7 @@ import EstimateFormCard from '../components/EstimateFormCard.astro';
   <section class="bg-white">
     <div class="mx-auto max-w-6xl px-6 sm:px-10 py-20 md:py-28 flex flex-col gap-14">
 
-      <div class="grid gap-8 lg:grid-cols-2 lg:items-end">
+      <div class="grid gap-8 lg:grid-cols-2 lg:items-start">
         <div class="flex flex-col gap-5">
           <div class="flex gap-3 items-center font-display font-semibold uppercase tracking-[0.22em] text-[0.875rem] text-accent-dark">
             <span class="w-10 h-[2px] bg-accent-dark shrink-0"></span>
@@ -278,7 +278,7 @@ import EstimateFormCard from '../components/EstimateFormCard.astro';
       {ctxBanner && (
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5 px-8 py-6 border border-[#DDD8CF] rounded-(--radius-brand-card)">
           <span class="text-lg leading-relaxed text-ink">{ctxBanner}</span>
-          <a href="/about" class="shrink-0 font-display font-semibold uppercase tracking-[0.1em] text-base text-ink border-b-2 border-accent pb-1 hover:text-accent transition-colors self-start sm:self-auto">About D&amp;D LandWorks →</a>
+          <a href="/about" class="shrink-0 font-display font-semibold uppercase tracking-[0.1em] text-base text-ink border-b-2 border-accent pb-1 hover:text-accent transition-colors self-start sm:self-auto">About D&amp;D Land Works →</a>
         </div>
       )}
 
