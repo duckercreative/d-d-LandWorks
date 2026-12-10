@@ -66,6 +66,7 @@ interface Props {
   ctxH2Light: string;
   ctxH2Bold: string;
   ctxIntro: string;
+  ctxIntro2?: string;
   ctxLeft: CompareCard;
   ctxRight: CompareCard;
   ctxBanner?: string;
@@ -128,6 +129,7 @@ const {
   ctxH2Light,
   ctxH2Bold,
   ctxIntro,
+  ctxIntro2,
   ctxLeft,
   ctxRight,
   ctxBanner,
@@ -236,8 +238,9 @@ import EstimateFormCard from '../components/EstimateFormCard.astro';
             <span class="block font-light">{ctxH2Light}</span>
             <span class="block font-semibold">{ctxH2Bold}</span>
           </h2>
+          {ctxIntro2 && <p class="text-lg leading-relaxed text-slate-600">{ctxIntro}</p>}
         </div>
-        <p class="text-lg leading-relaxed text-slate-600">{ctxIntro}</p>
+        <p class="text-lg leading-relaxed text-slate-600">{ctxIntro2 ?? ctxIntro}</p>
       </div>
 
       <div class="relative grid gap-6 sm:grid-cols-2">
