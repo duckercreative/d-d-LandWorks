@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.ddlandworksllc.com"
+        }
+      ],
+      "destination": "https://ddlandworksllc.com/$1",
+      "permanent": true
+    }
+  ]
+}
