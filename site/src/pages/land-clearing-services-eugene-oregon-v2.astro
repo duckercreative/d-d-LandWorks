@@ -7,12 +7,12 @@ import CTABlock from '../components/CTABlock.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
 
 const propertyFactors = [
-  { title: 'Utility and Water Lines', description: 'Water lines and other underground utilities may need a trench to reach the right location. The digging is separate from the plumbing or utility work that follows.', href: '/contact', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m0 0-4-4m4 4 4-4M4 8h16" />' },
-  { title: 'Electrical Conduit', description: 'Electrical conduit can run underground inside a trench. D&D can handle the excavation, while the electrical work is handled by the proper electrical professional.', href: '/contact', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />' },
-  { title: 'Irrigation Lines', description: 'Irrigation lines may need a narrow trench across part of a property. The route can depend on the layout of the yard, ground conditions, and access.', href: '/contact', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 7 6 11a6 6 0 1 1-12 0c0-4 6-11 6-11Z" />' },
-  { title: 'Drainage and Ditches', description: 'Water problems may call for a trench or ditch to give runoff a path. The right approach depends on the slope, ground, and where the water needs to go.', href: '/contact', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 17h4l4-9 4 5 3-4h3M17 6h3v3" />' },
-  { title: 'Septic-Related Excavation', description: 'Some septic projects require excavation for tanks, lines, or other parts of the system. D&D\'s role is the digging; septic design and related work are separate.', href: '/contact', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M3 6h18M3 18h18" />' },
-  { title: 'Residential Trenching', description: 'Homeowners may need trenching for several types of property work. If you\'re not sure what kind of trench you need, we can look at the project and explain the excavation involved.', href: '/contact', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 20 9 8l4 6 2-3 6 9H3Z" />' },
+  { title: 'Utility and Water Lines', description: 'Water lines and other underground utilities may need a trench to reach the right location. The digging is separate from the plumbing or utility work that follows.', href: '/contact/', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m0 0-4-4m4 4 4-4M4 8h16" />' },
+  { title: 'Electrical Conduit', description: 'Electrical conduit can run underground inside a trench. D&D can handle the excavation, while the electrical work is handled by the proper electrical professional.', href: '/contact/', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />' },
+  { title: 'Irrigation Lines', description: 'Irrigation lines may need a narrow trench across part of a property. The route can depend on the layout of the yard, ground conditions, and access.', href: '/contact/', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3s6 7 6 11a6 6 0 1 1-12 0c0-4 6-11 6-11Z" />' },
+  { title: 'Drainage and Ditches', description: 'Water problems may call for a trench or ditch to give runoff a path. The right approach depends on the slope, ground, and where the water needs to go.', href: '/contact/', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 17h4l4-9 4 5 3-4h3M17 6h3v3" />' },
+  { title: 'Septic-Related Excavation', description: 'Some septic projects require excavation for tanks, lines, or other parts of the system. D&D\'s role is the digging; septic design and related work are separate.', href: '/contact/', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M3 6h18M3 18h18" />' },
+  { title: 'Residential Trenching', description: 'Homeowners may need trenching for several types of property work. If you\'re not sure what kind of trench you need, we can look at the project and explain the excavation involved.', href: '/contact/', icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 20 9 8l4 6 2-3 6 9H3Z" />' },
 ];
 
 const faqs = [
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     question: 'How much does trenching cost in Eugene, Oregon?',
-    answer: 'Trenching cost depends on the length, depth, soil, access, slope, and site conditions. Hard ground or difficult access can add work. D&D LandWorks can look at your property and provide a free estimate.',
+    answer: 'Trenching cost depends on the length, depth, soil, access, slope, and site conditions. Hard ground or difficult access can add work. D&D Land Works can look at your property and provide a free estimate.',
   },
   {
     question: 'How much does it cost to trench 100 feet for irrigation?',
@@ -48,7 +48,7 @@ const serviceSchema = {
     {
       '@type': 'GeneralContractor',
       '@id': 'https://ddlandworksllc.com/#business',
-      name: 'D&D LandWorks',
+      name: 'D&D Land Works',
       url: 'https://ddlandworksllc.com/',
       telephone: '+15414018726',
       email: 'david@ddlandworks.com',
@@ -105,7 +105,7 @@ const serviceSchema = {
     headline="Trenching Services in Eugene, Oregon"
     subheadline="Need a trench for a water line, utility, irrigation, drainage, or another project? We dig trenches for Eugene-area properties and work around the ground, slope, access, and existing site conditions. We'll look at what you need dug and explain the work before it starts."
     primaryCta={{ label: 'Call 541-401-8726', href: 'tel:5414018726' }}
-    secondaryCta={{ label: 'Free Estimate', href: '/contact' }}
+    secondaryCta={{ label: 'Free Estimate', href: '/contact/' }}
   />
 
   <!-- Why Is Water Collecting -->
@@ -130,9 +130,9 @@ const serviceSchema = {
           <div class="mt-5 flex flex-col gap-4 text-slate-700 leading-relaxed">
             <p>Trenching means digging a narrow path into the ground. The trench gives a pipe, conduit, drainage line, or other underground service a place to go.</p>
             <p>The work starts with the ground and soil on your property. The trench route, size, and depth depend on what the trench is for and the conditions around it.</p>
-            <p>For larger digging needs, trenching may be part of a wider excavation project. Contact D&D LandWorks to discuss what needs to be dug and how your property may affect the work.</p>
+            <p>For larger digging needs, trenching may be part of a wider excavation project. Contact D&D Land Works to discuss what needs to be dug and how your property may affect the work.</p>
           </div>
-          <a href="/contact" class="btn-pill mt-8 inline-flex">
+          <a href="/contact/" class="btn-pill mt-8 inline-flex">
             Talk About Your Project
             <span class="btn-pill-icon">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
@@ -186,8 +186,8 @@ const serviceSchema = {
       </div>
     </div>
     <div class="mx-auto max-w-3xl px-4 pt-4 pb-20 md:pb-24 text-center flex flex-wrap justify-center gap-4">
-      <a href="/contact" class="btn btn-cta inline-flex">Talk Through Your Project</a>
-      <a href="/contact" class="btn btn-outline inline-flex">Request a Free Estimate</a>
+      <a href="/contact/" class="btn btn-cta inline-flex">Talk Through Your Project</a>
+      <a href="/contact/" class="btn btn-outline inline-flex">Request a Free Estimate</a>
     </div>
   </section>
 
@@ -205,12 +205,12 @@ const serviceSchema = {
       </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {[
-          { title: 'Underground Lines', description: 'A trench can give a water line, conduit, or other underground service a place to run. Its route depends on the project and property.', href: '/contact', linkLabel: 'Get an Estimate' },
-          { title: 'Moving Water', description: 'A ditch can give rain and runoff a path to move away from an area. The slope and ground conditions help determine where the water can go.', href: '/contact', linkLabel: 'Get an Estimate' },
-          { title: 'Shape and Size', description: 'Trenches and ditches can vary in width, depth, and shape. The work depends on what the digging needs to accomplish.', href: '/contact', linkLabel: 'Get an Estimate' },
-          { title: 'Ground Conditions', description: 'Soil, wet ground, slope, and access can affect the digging. These conditions can also affect where the trench or ditch can go.', href: '/contact', linkLabel: 'Get an Estimate' },
-          { title: 'Utility Routes', description: 'A utility trench follows the planned route for an underground line. Existing utilities should be located before excavation begins.', href: '/contact', linkLabel: 'Get an Estimate' },
-          { title: 'Choosing the Right One', description: 'Not sure whether your project needs a trench or ditch? We can look at the property and explain what type of excavation may fit your project.', href: '/contact', linkLabel: 'Get an Estimate' },
+          { title: 'Underground Lines', description: 'A trench can give a water line, conduit, or other underground service a place to run. Its route depends on the project and property.', href: '/contact/', linkLabel: 'Get an Estimate' },
+          { title: 'Moving Water', description: 'A ditch can give rain and runoff a path to move away from an area. The slope and ground conditions help determine where the water can go.', href: '/contact/', linkLabel: 'Get an Estimate' },
+          { title: 'Shape and Size', description: 'Trenches and ditches can vary in width, depth, and shape. The work depends on what the digging needs to accomplish.', href: '/contact/', linkLabel: 'Get an Estimate' },
+          { title: 'Ground Conditions', description: 'Soil, wet ground, slope, and access can affect the digging. These conditions can also affect where the trench or ditch can go.', href: '/contact/', linkLabel: 'Get an Estimate' },
+          { title: 'Utility Routes', description: 'A utility trench follows the planned route for an underground line. Existing utilities should be located before excavation begins.', href: '/contact/', linkLabel: 'Get an Estimate' },
+          { title: 'Choosing the Right One', description: 'Not sure whether your project needs a trench or ditch? We can look at the property and explain what type of excavation may fit your project.', href: '/contact/', linkLabel: 'Get an Estimate' },
         ].map((card) => (
           <div class="card flex flex-col gap-3">
             <h3 class="font-display font-bold uppercase tracking-wide text-base text-ink">{card.title}</h3>
@@ -225,7 +225,7 @@ const serviceSchema = {
         ))}
       </div>
       <div class="mt-12 text-center">
-        <a href="/contact" class="btn-pill inline-flex">
+        <a href="/contact/" class="btn-pill inline-flex">
           Talk About Your Property
           <span class="btn-pill-icon">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
@@ -267,7 +267,7 @@ const serviceSchema = {
         ))}
       </div>
       <div class="mt-10 flex flex-wrap justify-center gap-4">
-        <a href="/contact" class="btn btn-cta">Get a Free Estimate</a>
+        <a href="/contact/" class="btn btn-cta">Get a Free Estimate</a>
         <a href="tel:5414018726" class="btn btn-outline border-white/30 text-white hover:bg-white/10">Call 541-401-8726</a>
       </div>
     </div>
@@ -280,10 +280,10 @@ const serviceSchema = {
         <div>
           <p class="font-display font-semibold uppercase tracking-widest text-sm text-brand-blue mb-4">Trenching Services</p>
           <h2 class="font-display font-black uppercase tracking-tight text-3xl text-ink md:text-4xl">
-            What Kind of Trenching Can D&D LandWorks Handle?
+            What Kind of Trenching Can D&D Land Works Handle?
           </h2>
           <p class="mt-5 text-slate-600 leading-relaxed">
-            On Eugene-area properties, trenching can mean different things. You may need a line across a yard, a ditch for water, or excavation for a rural property project. D&D LandWorks can help with the digging and ground work needed for these projects.
+            On Eugene-area properties, trenching can mean different things. You may need a line across a yard, a ditch for water, or excavation for a rural property project. D&D Land Works can help with the digging and ground work needed for these projects.
           </p>
           <ul class="mt-10 flex flex-col gap-7">
             {[
@@ -305,7 +305,7 @@ const serviceSchema = {
               </li>
             ))}
           </ul>
-          <a href="/contact" class="btn-pill mt-10 inline-flex">
+          <a href="/contact/" class="btn-pill mt-10 inline-flex">
             Talk About Your Property
             <span class="btn-pill-icon">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
@@ -335,12 +335,12 @@ const serviceSchema = {
           Trenching Services in Eugene, Springfield, and Lane County
         </h2>
         <div class="mt-5 text-slate-600 max-w-2xl mx-auto leading-relaxed flex flex-col gap-3">
-          <p>D&D LandWorks provides trench excavation for property owners in Eugene, Springfield, and nearby parts of Lane County. We can look at your property, access, and ground conditions to help determine what the trenching work may involve.</p>
+          <p>D&D Land Works provides trench excavation for property owners in Eugene, Springfield, and nearby parts of Lane County. We can look at your property, access, and ground conditions to help determine what the trenching work may involve.</p>
         </div>
       </div>
       <div class="grid gap-6 lg:grid-cols-2 lg:gap-8 items-stretch">
         <div class="overflow-hidden rounded-(--radius-brand-card) bg-ink shadow-lg">
-          <a href="/excavation-contractor-eugene-or" class="flex items-center gap-3 bg-brand-blue px-6 py-4 text-white transition-opacity hover:opacity-90">
+          <a href="/excavation-contractor-eugene-or/" class="flex items-center gap-3 bg-brand-blue px-6 py-4 text-white transition-opacity hover:opacity-90">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c4.4-3.4 7-7 7-10.5A7 7 0 0 0 5 10.5C5 14 7.6 17.6 12 21Z" />
               <circle cx="12" cy="10.5" r="2" fill="currentColor" stroke="none" />
@@ -348,15 +348,15 @@ const serviceSchema = {
             <span class="font-display font-bold uppercase tracking-wide text-sm">Eugene, OR</span>
           </a>
           {[
-            { label: 'Springfield', href: '/excavation-contractor-springfield-or' },
-            { label: 'Cottage Grove', href: '/excavation-contractor-cottage-grove-or' },
-            { label: 'Junction City', href: '/excavation-contractor-junction-city-or' },
-            { label: 'Creswell', href: '/excavation-contractor-creswell-or' },
-            { label: 'Veneta', href: '/excavation-contractor-veneta-or' },
-            { label: 'Florence', href: '/excavation-contractor-florence-or' },
-            { label: 'Oakridge', href: '/locations/oakridge' },
-            { label: 'Coburg', href: '/excavation-contractor-coburg-or' },
-            { label: 'Lowell', href: '/excavation-contractor-lowell-or' },
+            { label: 'Springfield', href: '/excavation-contractor-springfield-or/' },
+            { label: 'Cottage Grove', href: '/excavation-contractor-cottage-grove-or/' },
+            { label: 'Junction City', href: '/excavation-contractor-junction-city-or/' },
+            { label: 'Creswell', href: '/excavation-contractor-creswell-or/' },
+            { label: 'Veneta', href: '/excavation-contractor-veneta-or/' },
+            { label: 'Florence', href: '/excavation-contractor-florence-or/' },
+            { label: 'Oakridge', href: '/locations/oakridge/' },
+            { label: 'Coburg', href: '/excavation-contractor-coburg-or/' },
+            { label: 'Lowell', href: '/excavation-contractor-lowell-or/' },
           ].map((area) => (
             <a href={area.href} class="flex items-center gap-3 border-t border-white/10 px-6 py-4 text-white/70 transition-colors hover:bg-white/5 hover:text-white">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0 text-white/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -369,7 +369,7 @@ const serviceSchema = {
         </div>
         <div class="overflow-hidden rounded-(--radius-brand-card) border border-slate-200 shadow-md min-h-[400px]">
           <iframe
-            title="D&D LandWorks service area map, Lane County, Oregon"
+            title="D&D Land Works service area map, Lane County, Oregon"
             src="https://maps.google.com/maps?q=Lane+County,+Oregon&z=9&output=embed"
             width="100%"
             height="100%"
@@ -392,10 +392,10 @@ const serviceSchema = {
       </h2>
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {[
-          { title: 'Site Preparation', description: 'Clearing, grading, and prepping your lot before a build starts � often the step before foundation excavation.', href: '/site-preparation-contractor-eugene-or' },
-          { title: 'Land Clearing', description: 'Removing brush and overgrowth from your property before site prep and foundation excavation can begin.', href: '/land-clearing-services-eugene-or' },
-          { title: 'Grading & Leveling', description: 'Rough and finish grading for building pads, yards, and drainage slope � often follows excavation work.', href: '/land-grading-services-eugene-or' },
-          { title: 'Utility Excavation', description: 'Trenching and backfill for water, sewer, and utility lines connected to your new build.', href: '/utility-trenching-eugene-or' },
+          { title: 'Site Preparation', description: 'Clearing, grading, and prepping your lot before a build starts � often the step before foundation excavation.', href: '/site-preparation-contractor-eugene-or/' },
+          { title: 'Land Clearing', description: 'Removing brush and overgrowth from your property before site prep and foundation excavation can begin.', href: '/land-clearing-services-eugene-or/' },
+          { title: 'Grading & Leveling', description: 'Rough and finish grading for building pads, yards, and drainage slope � often follows excavation work.', href: '/land-grading-services-eugene-or/' },
+          { title: 'Utility Excavation', description: 'Trenching and backfill for water, sewer, and utility lines connected to your new build.', href: '/utility-trenching-eugene-or/' },
         ].map((item) => (
           <a href={item.href} class="card group flex flex-col gap-3 hover:border-brand-blue transition-colors">
             <h3 class="font-display font-bold uppercase tracking-wide text-sm text-ink group-hover:text-brand-blue transition-colors">
@@ -416,9 +416,9 @@ const serviceSchema = {
 <CTABlock
     eyebrow="Talk With David"
     headline="Need a Trench Dug on Your Eugene-Area Property?"
-    subheadline="If you need a trench for water, utilities, irrigation, drainage, or another project, D&D LandWorks can look at the digging involved. Call 541-401-8726 to discuss your project and get a free estimate."
+    subheadline="If you need a trench for water, utilities, irrigation, drainage, or another project, D&D Land Works can look at the digging involved. Call 541-401-8726 to discuss your project and get a free estimate."
     ctaLabel="Request a Free Estimate"
-    ctaHref="/contact"
+    ctahref="/contact/"
     phone="541-401-8726"
   />
 </BaseLayout>
