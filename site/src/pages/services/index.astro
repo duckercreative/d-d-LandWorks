@@ -31,9 +31,49 @@ const services = [
 		subheadline="Twelve services, one contractor. From the first cut to the last inspection, D&D Land Works handles site prep, grading, drainage, utility work, and septic excavation."
 		primaryCta={{ label: 'Call 541-401-8726', href: 'tel:5414018726' }}
 	/>
+	<!-- Intro -->
+	<section class="bg-white border-b border-slate-100">
+		<div class="mx-auto max-w-3xl px-6 py-12 text-center">
+			<p class="text-slate-700 text-lg leading-relaxed">
+				D&D Land Works handles excavation, grading, land clearing, drainage, utility trenching, and septic installation across Lane County, Oregon. David Deggelman operates every job personally — no subcontractors, no crews you don't know. CCB licensed (#261742) and DEQ certified (PLC# 39996) for septic work.
+			</p>
+			<p class="mt-4 text-slate-600 leading-relaxed">
+				Most excavation projects in this area involve more than one type of work. A new driveway may need grading and drainage. A building lot may need clearing before site prep begins. Because D&D Land Works covers all of these services, one estimate covers the full scope — no handoffs, no coordination gaps between contractors.
+			</p>
+			<p class="mt-4 text-slate-600 leading-relaxed">
+				Estimates are free and done in person. David walks the property before quoting so the price reflects actual site conditions — slope, soil, access, and what the project actually requires.
+			</p>
+		</div>
+	</section>
+
+	<!-- Service grid -->
 	<section class="mx-auto max-w-6xl px-4 py-16">
 		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 			{services.map((service) => <ServiceCard {...service} />)}
+		</div>
+	</section>
+
+	<!-- How it works -->
+	<section class="bg-slate-50 border-t border-slate-100">
+		<div class="mx-auto max-w-4xl px-6 py-14">
+			<h2 class="font-display font-bold text-2xl text-ink mb-8 text-center">How D&D Land Works Approaches a Job</h2>
+			<div class="grid gap-6 sm:grid-cols-3 text-center">
+				<div>
+					<div class="text-3xl font-display font-bold text-brand-blue mb-2">01</div>
+					<h3 class="font-display font-semibold text-ink mb-1">Site Walk</h3>
+					<p class="text-sm text-slate-600">David visits the property to assess slope, soil, access, and scope before giving a number.</p>
+				</div>
+				<div>
+					<div class="text-3xl font-display font-bold text-brand-blue mb-2">02</div>
+					<h3 class="font-display font-semibold text-ink mb-1">Written Estimate</h3>
+					<p class="text-sm text-slate-600">The estimate describes exactly what will be done and what it will cost — no vague line items.</p>
+				</div>
+				<div>
+					<div class="text-3xl font-display font-bold text-brand-blue mb-2">03</div>
+					<h3 class="font-display font-semibold text-ink mb-1">Work Completed</h3>
+					<p class="text-sm text-slate-600">David runs the equipment, manages the job, and leaves the site clean when the work is done.</p>
+				</div>
+			</div>
 		</div>
 	</section>
 	<CTABlock
