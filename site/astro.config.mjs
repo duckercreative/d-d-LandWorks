@@ -23,6 +23,9 @@ export default defineConfig({
     '/services/brush-clearing': '/brush-clearing-eugene-oregon',
     '/services/site-preparation': '/site-preparation-contractor-eugene-oregon',
     '/services/slope-stabilization': '/slope-stabilization-eugene-oregon',
+    '/blog/deq-certification-septic-install': '/blog/',
+    '/blog/land-clearing-vs-brush-clearing': '/blog/',
+    '/blog/signs-your-yard-needs-drainage-work': '/blog/',
   },
   vite: {
     plugins: [tailwindcss()],
