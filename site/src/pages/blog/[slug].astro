@@ -116,7 +116,7 @@ const shareText = encodeURIComponent(post.title);
 					<ul class="mt-4 flex flex-col gap-3 text-sm">
 						{categories.map((category) => (
 							<li>
-								<a href="/blog" class="font-medium text-slate-700 hover:text-brand-blue transition-colors">{category}</a>
+								<a href="/blog/" class="font-medium text-slate-700 hover:text-brand-blue transition-colors">{category}</a>
 							</li>
 						))}
 					</ul>
@@ -128,7 +128,7 @@ const shareText = encodeURIComponent(post.title);
 						{recentPosts.map((recent) => (
 							<li class="flex items-center gap-3">
 								<img src={recent.image} alt="" class="h-12 w-12 shrink-0 rounded-(--radius-brand) object-cover" loading="lazy" />
-								<a href={`/blog/${recent.slug}`} class="text-sm font-semibold leading-snug text-ink hover:text-brand-blue transition-colors">
+								<a href={`/blog/${recent.slug}/`} class="text-sm font-semibold leading-snug text-ink hover:text-brand-blue transition-colors">
 									{recent.title}
 								</a>
 							</li>
@@ -152,7 +152,7 @@ const shareText = encodeURIComponent(post.title);
 			<h2 class="font-display font-bold uppercase tracking-tight text-2xl text-ink">Related Posts</h2>
 			<div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 				{related.map((relatedPost) => (
-					<a href={`/blog/${relatedPost.slug}`} class="card overflow-hidden p-0 block hover:shadow-md hover:border-brand-blue transition-all group">
+					<a href={`/blog/${relatedPost.slug}/`} class="card overflow-hidden p-0 block hover:shadow-md hover:border-brand-blue transition-all group">
 						<img src={relatedPost.image} alt={relatedPost.title} class="h-40 w-full object-cover" loading="lazy" decoding="async" />
 						<div class="p-4">
 							<h3 class="font-display font-bold text-base text-brand-blue group-hover:text-brand-blue-dark transition-colors">

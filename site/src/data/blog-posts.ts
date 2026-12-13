@@ -162,7 +162,7 @@ export const posts: BlogPost[] = [
     date: 'August 5, 2026',
     author: 'David Deggelman',
     category: 'Drainage',
-    image: '/service-drainage-excavation.webp',
+    image: '/drainage-pipe-installation-eugene-oregon.webp',
     draft: true,
   },
   {
